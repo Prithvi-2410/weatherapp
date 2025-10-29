@@ -1,7 +1,7 @@
 var cityInput = document.getElementById("searchCity");
 
 // ✅ Add your OpenWeatherMap API Key here
-var apiKey = ""; 
+var  weatherAPIKey = ""; 
 
 // ✅ Random Background (No Change)
 var backgroundsList = [
@@ -170,3 +170,4 @@ document.getElementById("resetBtn").addEventListener("click", function (e) {
   e.preventDefault();
   location.reload();
 });
+
